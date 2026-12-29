@@ -1,0 +1,1804 @@
+{
+ "levels": [
+  {
+   "id": 1,
+   "world": 0,
+   "name": "Modern City 1",
+   "objective": "Distance",
+   "target": 825,
+   "baseSpeed": 12,
+   "maxSpeed": 20,
+   "acceleration": 0.1,
+   "obstacleDensity": 0.35,
+   "coinDensity": 0.7,
+   "movingChance": 0,
+   "starScores": [
+    825,
+    1155,
+    1568
+   ]
+  },
+  {
+   "id": 2,
+   "world": 0,
+   "name": "Modern City 2",
+   "objective": "Distance",
+   "target": 850,
+   "baseSpeed": 12.2,
+   "maxSpeed": 20.2,
+   "acceleration": 0.101,
+   "obstacleDensity": 0.36,
+   "coinDensity": 0.7,
+   "movingChance": 0.01,
+   "starScores": [
+    850,
+    1190,
+    1615
+   ]
+  },
+  {
+   "id": 3,
+   "world": 0,
+   "name": "Modern City 3",
+   "objective": "Coins",
+   "target": 43,
+   "baseSpeed": 12.3,
+   "maxSpeed": 20.3,
+   "acceleration": 0.102,
+   "obstacleDensity": 0.36,
+   "coinDensity": 0.69,
+   "movingChance": 0.02,
+   "starScores": [
+    344,
+    516,
+    774
+   ]
+  },
+  {
+   "id": 4,
+   "world": 0,
+   "name": "Modern City 4",
+   "objective": "Distance",
+   "target": 900,
+   "baseSpeed": 12.4,
+   "maxSpeed": 20.4,
+   "acceleration": 0.104,
+   "obstacleDensity": 0.37,
+   "coinDensity": 0.69,
+   "movingChance": 0.03,
+   "starScores": [
+    900,
+    1260,
+    1710
+   ]
+  },
+  {
+   "id": 5,
+   "world": 0,
+   "name": "Modern City 5",
+   "objective": "Time",
+   "target": 48,
+   "baseSpeed": 12.6,
+   "maxSpeed": 20.6,
+   "acceleration": 0.105,
+   "obstacleDensity": 0.37,
+   "coinDensity": 0.69,
+   "movingChance": 0.04,
+   "starScores": [
+    672,
+    960,
+    1344
+   ]
+  },
+  {
+   "id": 6,
+   "world": 0,
+   "name": "Modern City 6",
+   "objective": "Coins",
+   "target": 46,
+   "baseSpeed": 12.8,
+   "maxSpeed": 20.8,
+   "acceleration": 0.106,
+   "obstacleDensity": 0.38,
+   "coinDensity": 0.69,
+   "movingChance": 0.05,
+   "starScores": [
+    368,
+    552,
+    828
+   ]
+  },
+  {
+   "id": 7,
+   "world": 0,
+   "name": "Modern City 7",
+   "objective": "Distance",
+   "target": 975,
+   "baseSpeed": 12.9,
+   "maxSpeed": 20.9,
+   "acceleration": 0.107,
+   "obstacleDensity": 0.38,
+   "coinDensity": 0.68,
+   "movingChance": 0.06,
+   "starScores": [
+    975,
+    1365,
+    1853
+   ]
+  },
+  {
+   "id": 8,
+   "world": 0,
+   "name": "Modern City 8",
+   "objective": "Distance",
+   "target": 1000,
+   "baseSpeed": 13.1,
+   "maxSpeed": 21.1,
+   "acceleration": 0.108,
+   "obstacleDensity": 0.39,
+   "coinDensity": 0.68,
+   "movingChance": 0.07,
+   "starScores": [
+    1000,
+    1400,
+    1900
+   ]
+  },
+  {
+   "id": 9,
+   "world": 0,
+   "name": "Modern City 9",
+   "objective": "Coins",
+   "target": 49,
+   "baseSpeed": 13.2,
+   "maxSpeed": 21.2,
+   "acceleration": 0.11,
+   "obstacleDensity": 0.39,
+   "coinDensity": 0.68,
+   "movingChance": 0.08,
+   "starScores": [
+    392,
+    588,
+    882
+   ]
+  },
+  {
+   "id": 10,
+   "world": 0,
+   "name": "Modern City 10",
+   "objective": "Time",
+   "target": 51,
+   "baseSpeed": 13.3,
+   "maxSpeed": 21.3,
+   "acceleration": 0.111,
+   "obstacleDensity": 0.4,
+   "coinDensity": 0.68,
+   "movingChance": 0.09,
+   "starScores": [
+    714,
+    1020,
+    1428
+   ]
+  },
+  {
+   "id": 11,
+   "world": 0,
+   "name": "Modern City 11",
+   "objective": "Distance",
+   "target": 1075,
+   "baseSpeed": 13.5,
+   "maxSpeed": 21.5,
+   "acceleration": 0.112,
+   "obstacleDensity": 0.41,
+   "coinDensity": 0.67,
+   "movingChance": 0.1,
+   "starScores": [
+    1075,
+    1505,
+    2043
+   ]
+  },
+  {
+   "id": 12,
+   "world": 0,
+   "name": "Modern City 12",
+   "objective": "Coins",
+   "target": 52,
+   "baseSpeed": 13.7,
+   "maxSpeed": 21.7,
+   "acceleration": 0.113,
+   "obstacleDensity": 0.41,
+   "coinDensity": 0.67,
+   "movingChance": 0.11,
+   "starScores": [
+    416,
+    624,
+    936
+   ]
+  },
+  {
+   "id": 13,
+   "world": 0,
+   "name": "Modern City 13",
+   "objective": "Distance",
+   "target": 1125,
+   "baseSpeed": 13.8,
+   "maxSpeed": 21.8,
+   "acceleration": 0.115,
+   "obstacleDensity": 0.42,
+   "coinDensity": 0.67,
+   "movingChance": 0.12,
+   "starScores": [
+    1125,
+    1575,
+    2138
+   ]
+  },
+  {
+   "id": 14,
+   "world": 0,
+   "name": "Modern City 14",
+   "objective": "Distance",
+   "target": 1150,
+   "baseSpeed": 13.9,
+   "maxSpeed": 21.9,
+   "acceleration": 0.116,
+   "obstacleDensity": 0.42,
+   "coinDensity": 0.67,
+   "movingChance": 0.13,
+   "starScores": [
+    1150,
+    1610,
+    2185
+   ]
+  },
+  {
+   "id": 15,
+   "world": 0,
+   "name": "Modern City 15",
+   "objective": "Time",
+   "target": 54,
+   "baseSpeed": 14.1,
+   "maxSpeed": 22.1,
+   "acceleration": 0.117,
+   "obstacleDensity": 0.43,
+   "coinDensity": 0.66,
+   "movingChance": 0.14,
+   "starScores": [
+    756,
+    1080,
+    1512
+   ]
+  },
+  {
+   "id": 16,
+   "world": 0,
+   "name": "Modern City 16",
+   "objective": "Distance",
+   "target": 1200,
+   "baseSpeed": 14.3,
+   "maxSpeed": 22.3,
+   "acceleration": 0.118,
+   "obstacleDensity": 0.43,
+   "coinDensity": 0.66,
+   "movingChance": 0.15,
+   "starScores": [
+    1200,
+    1680,
+    2280
+   ]
+  },
+  {
+   "id": 17,
+   "world": 0,
+   "name": "Modern City 17",
+   "objective": "Distance",
+   "target": 1225,
+   "baseSpeed": 14.4,
+   "maxSpeed": 22.4,
+   "acceleration": 0.119,
+   "obstacleDensity": 0.44,
+   "coinDensity": 0.66,
+   "movingChance": 0.16,
+   "starScores": [
+    1225,
+    1715,
+    2328
+   ]
+  },
+  {
+   "id": 18,
+   "world": 0,
+   "name": "Modern City 18",
+   "objective": "Coins",
+   "target": 58,
+   "baseSpeed": 14.6,
+   "maxSpeed": 22.6,
+   "acceleration": 0.121,
+   "obstacleDensity": 0.44,
+   "coinDensity": 0.66,
+   "movingChance": 0.17,
+   "starScores": [
+    464,
+    696,
+    1044
+   ]
+  },
+  {
+   "id": 19,
+   "world": 0,
+   "name": "Modern City 19",
+   "objective": "Distance",
+   "target": 1275,
+   "baseSpeed": 14.7,
+   "maxSpeed": 22.7,
+   "acceleration": 0.122,
+   "obstacleDensity": 0.45,
+   "coinDensity": 0.65,
+   "movingChance": 0.18,
+   "starScores": [
+    1275,
+    1785,
+    2423
+   ]
+  },
+  {
+   "id": 20,
+   "world": 0,
+   "name": "Modern City 20",
+   "objective": "Time",
+   "target": 60,
+   "baseSpeed": 14.8,
+   "maxSpeed": 22.8,
+   "acceleration": 0.123,
+   "obstacleDensity": 0.46,
+   "coinDensity": 0.65,
+   "movingChance": 0.19,
+   "starScores": [
+    840,
+    1200,
+    1680
+   ]
+  },
+  {
+   "id": 21,
+   "world": 1,
+   "name": "Tropical Island 1",
+   "objective": "Distance",
+   "target": 1325,
+   "baseSpeed": 13.2,
+   "maxSpeed": 22.7,
+   "acceleration": 0.124,
+   "obstacleDensity": 0.46,
+   "coinDensity": 0.65,
+   "movingChance": 0.12,
+   "starScores": [
+    1325,
+    1855,
+    2518
+   ]
+  },
+  {
+   "id": 22,
+   "world": 1,
+   "name": "Tropical Island 2",
+   "objective": "Distance",
+   "target": 1350,
+   "baseSpeed": 13.3,
+   "maxSpeed": 22.8,
+   "acceleration": 0.125,
+   "obstacleDensity": 0.47,
+   "coinDensity": 0.65,
+   "movingChance": 0.13,
+   "starScores": [
+    1350,
+    1890,
+    2565
+   ]
+  },
+  {
+   "id": 23,
+   "world": 1,
+   "name": "Tropical Island 3",
+   "objective": "Coins",
+   "target": 63,
+   "baseSpeed": 13.5,
+   "maxSpeed": 23,
+   "acceleration": 0.127,
+   "obstacleDensity": 0.47,
+   "coinDensity": 0.64,
+   "movingChance": 0.14,
+   "starScores": [
+    504,
+    756,
+    1134
+   ]
+  },
+  {
+   "id": 24,
+   "world": 1,
+   "name": "Tropical Island 4",
+   "objective": "Distance",
+   "target": 1400,
+   "baseSpeed": 13.6,
+   "maxSpeed": 23.1,
+   "acceleration": 0.128,
+   "obstacleDensity": 0.48,
+   "coinDensity": 0.64,
+   "movingChance": 0.15,
+   "starScores": [
+    1400,
+    1960,
+    2660
+   ]
+  },
+  {
+   "id": 25,
+   "world": 1,
+   "name": "Tropical Island 5",
+   "objective": "Time",
+   "target": 63,
+   "baseSpeed": 13.8,
+   "maxSpeed": 23.3,
+   "acceleration": 0.129,
+   "obstacleDensity": 0.48,
+   "coinDensity": 0.64,
+   "movingChance": 0.16,
+   "starScores": [
+    882,
+    1260,
+    1764
+   ]
+  },
+  {
+   "id": 26,
+   "world": 1,
+   "name": "Tropical Island 6",
+   "objective": "Coins",
+   "target": 66,
+   "baseSpeed": 13.9,
+   "maxSpeed": 23.4,
+   "acceleration": 0.13,
+   "obstacleDensity": 0.49,
+   "coinDensity": 0.64,
+   "movingChance": 0.17,
+   "starScores": [
+    528,
+    792,
+    1188
+   ]
+  },
+  {
+   "id": 27,
+   "world": 1,
+   "name": "Tropical Island 7",
+   "objective": "Distance",
+   "target": 1475,
+   "baseSpeed": 14.1,
+   "maxSpeed": 23.6,
+   "acceleration": 0.132,
+   "obstacleDensity": 0.49,
+   "coinDensity": 0.63,
+   "movingChance": 0.18,
+   "starScores": [
+    1475,
+    2065,
+    2803
+   ]
+  },
+  {
+   "id": 28,
+   "world": 1,
+   "name": "Tropical Island 8",
+   "objective": "Distance",
+   "target": 1500,
+   "baseSpeed": 14.3,
+   "maxSpeed": 23.8,
+   "acceleration": 0.133,
+   "obstacleDensity": 0.5,
+   "coinDensity": 0.63,
+   "movingChance": 0.19,
+   "starScores": [
+    1500,
+    2100,
+    2850
+   ]
+  },
+  {
+   "id": 29,
+   "world": 1,
+   "name": "Tropical Island 9",
+   "objective": "Coins",
+   "target": 69,
+   "baseSpeed": 14.4,
+   "maxSpeed": 23.9,
+   "acceleration": 0.134,
+   "obstacleDensity": 0.51,
+   "coinDensity": 0.63,
+   "movingChance": 0.2,
+   "starScores": [
+    552,
+    828,
+    1242
+   ]
+  },
+  {
+   "id": 30,
+   "world": 1,
+   "name": "Tropical Island 10",
+   "objective": "Time",
+   "target": 66,
+   "baseSpeed": 14.5,
+   "maxSpeed": 24,
+   "acceleration": 0.135,
+   "obstacleDensity": 0.51,
+   "coinDensity": 0.63,
+   "movingChance": 0.21,
+   "starScores": [
+    924,
+    1320,
+    1848
+   ]
+  },
+  {
+   "id": 31,
+   "world": 1,
+   "name": "Tropical Island 11",
+   "objective": "Distance",
+   "target": 1575,
+   "baseSpeed": 14.7,
+   "maxSpeed": 24.2,
+   "acceleration": 0.136,
+   "obstacleDensity": 0.52,
+   "coinDensity": 0.62,
+   "movingChance": 0.22,
+   "starScores": [
+    1575,
+    2205,
+    2993
+   ]
+  },
+  {
+   "id": 32,
+   "world": 1,
+   "name": "Tropical Island 12",
+   "objective": "Coins",
+   "target": 72,
+   "baseSpeed": 14.8,
+   "maxSpeed": 24.3,
+   "acceleration": 0.138,
+   "obstacleDensity": 0.52,
+   "coinDensity": 0.62,
+   "movingChance": 0.23,
+   "starScores": [
+    576,
+    864,
+    1296
+   ]
+  },
+  {
+   "id": 33,
+   "world": 1,
+   "name": "Tropical Island 13",
+   "objective": "Distance",
+   "target": 1625,
+   "baseSpeed": 15,
+   "maxSpeed": 24.5,
+   "acceleration": 0.139,
+   "obstacleDensity": 0.53,
+   "coinDensity": 0.62,
+   "movingChance": 0.24,
+   "starScores": [
+    1625,
+    2275,
+    3088
+   ]
+  },
+  {
+   "id": 34,
+   "world": 1,
+   "name": "Tropical Island 14",
+   "objective": "Distance",
+   "target": 1650,
+   "baseSpeed": 15.1,
+   "maxSpeed": 24.6,
+   "acceleration": 0.14,
+   "obstacleDensity": 0.53,
+   "coinDensity": 0.62,
+   "movingChance": 0.25,
+   "starScores": [
+    1650,
+    2310,
+    3135
+   ]
+  },
+  {
+   "id": 35,
+   "world": 1,
+   "name": "Tropical Island 15",
+   "objective": "Time",
+   "target": 69,
+   "baseSpeed": 15.3,
+   "maxSpeed": 24.8,
+   "acceleration": 0.141,
+   "obstacleDensity": 0.54,
+   "coinDensity": 0.61,
+   "movingChance": 0.26,
+   "starScores": [
+    966,
+    1380,
+    1932
+   ]
+  },
+  {
+   "id": 36,
+   "world": 1,
+   "name": "Tropical Island 16",
+   "objective": "Distance",
+   "target": 1700,
+   "baseSpeed": 15.4,
+   "maxSpeed": 24.9,
+   "acceleration": 0.142,
+   "obstacleDensity": 0.54,
+   "coinDensity": 0.61,
+   "movingChance": 0.27,
+   "starScores": [
+    1700,
+    2380,
+    3230
+   ]
+  },
+  {
+   "id": 37,
+   "world": 1,
+   "name": "Tropical Island 17",
+   "objective": "Distance",
+   "target": 1725,
+   "baseSpeed": 15.6,
+   "maxSpeed": 25.1,
+   "acceleration": 0.144,
+   "obstacleDensity": 0.55,
+   "coinDensity": 0.61,
+   "movingChance": 0.28,
+   "starScores": [
+    1725,
+    2415,
+    3278
+   ]
+  },
+  {
+   "id": 38,
+   "world": 1,
+   "name": "Tropical Island 18",
+   "objective": "Coins",
+   "target": 78,
+   "baseSpeed": 15.8,
+   "maxSpeed": 25.3,
+   "acceleration": 0.145,
+   "obstacleDensity": 0.56,
+   "coinDensity": 0.61,
+   "movingChance": 0.29,
+   "starScores": [
+    624,
+    936,
+    1404
+   ]
+  },
+  {
+   "id": 39,
+   "world": 1,
+   "name": "Tropical Island 19",
+   "objective": "Distance",
+   "target": 1775,
+   "baseSpeed": 15.9,
+   "maxSpeed": 25.4,
+   "acceleration": 0.146,
+   "obstacleDensity": 0.56,
+   "coinDensity": 0.6,
+   "movingChance": 0.3,
+   "starScores": [
+    1775,
+    2485,
+    3373
+   ]
+  },
+  {
+   "id": 40,
+   "world": 1,
+   "name": "Tropical Island 20",
+   "objective": "Time",
+   "target": 75,
+   "baseSpeed": 16.1,
+   "maxSpeed": 25.6,
+   "acceleration": 0.147,
+   "obstacleDensity": 0.57,
+   "coinDensity": 0.6,
+   "movingChance": 0.31,
+   "starScores": [
+    1050,
+    1500,
+    2100
+   ]
+  },
+  {
+   "id": 41,
+   "world": 2,
+   "name": "Snow Mountains 1",
+   "objective": "Distance",
+   "target": 1825,
+   "baseSpeed": 14.4,
+   "maxSpeed": 25.4,
+   "acceleration": 0.148,
+   "obstacleDensity": 0.57,
+   "coinDensity": 0.6,
+   "movingChance": 0.24,
+   "starScores": [
+    1825,
+    2555,
+    3468
+   ]
+  },
+  {
+   "id": 42,
+   "world": 2,
+   "name": "Snow Mountains 2",
+   "objective": "Distance",
+   "target": 1850,
+   "baseSpeed": 14.6,
+   "maxSpeed": 25.6,
+   "acceleration": 0.15,
+   "obstacleDensity": 0.58,
+   "coinDensity": 0.6,
+   "movingChance": 0.25,
+   "starScores": [
+    1850,
+    2590,
+    3515
+   ]
+  },
+  {
+   "id": 43,
+   "world": 2,
+   "name": "Snow Mountains 3",
+   "objective": "Coins",
+   "target": 83,
+   "baseSpeed": 14.7,
+   "maxSpeed": 25.7,
+   "acceleration": 0.151,
+   "obstacleDensity": 0.58,
+   "coinDensity": 0.59,
+   "movingChance": 0.26,
+   "starScores": [
+    664,
+    996,
+    1494
+   ]
+  },
+  {
+   "id": 44,
+   "world": 2,
+   "name": "Snow Mountains 4",
+   "objective": "Distance",
+   "target": 1900,
+   "baseSpeed": 14.8,
+   "maxSpeed": 25.8,
+   "acceleration": 0.152,
+   "obstacleDensity": 0.59,
+   "coinDensity": 0.59,
+   "movingChance": 0.27,
+   "starScores": [
+    1900,
+    2660,
+    3610
+   ]
+  },
+  {
+   "id": 45,
+   "world": 2,
+   "name": "Snow Mountains 5",
+   "objective": "Time",
+   "target": 78,
+   "baseSpeed": 15,
+   "maxSpeed": 26,
+   "acceleration": 0.153,
+   "obstacleDensity": 0.59,
+   "coinDensity": 0.59,
+   "movingChance": 0.28,
+   "starScores": [
+    1092,
+    1560,
+    2184
+   ]
+  },
+  {
+   "id": 46,
+   "world": 2,
+   "name": "Snow Mountains 6",
+   "objective": "Coins",
+   "target": 86,
+   "baseSpeed": 15.2,
+   "maxSpeed": 26.2,
+   "acceleration": 0.155,
+   "obstacleDensity": 0.6,
+   "coinDensity": 0.59,
+   "movingChance": 0.29,
+   "starScores": [
+    688,
+    1032,
+    1548
+   ]
+  },
+  {
+   "id": 47,
+   "world": 2,
+   "name": "Snow Mountains 7",
+   "objective": "Distance",
+   "target": 1975,
+   "baseSpeed": 15.3,
+   "maxSpeed": 26.3,
+   "acceleration": 0.156,
+   "obstacleDensity": 0.61,
+   "coinDensity": 0.58,
+   "movingChance": 0.3,
+   "starScores": [
+    1975,
+    2765,
+    3753
+   ]
+  },
+  {
+   "id": 48,
+   "world": 2,
+   "name": "Snow Mountains 8",
+   "objective": "Distance",
+   "target": 2000,
+   "baseSpeed": 15.5,
+   "maxSpeed": 26.5,
+   "acceleration": 0.157,
+   "obstacleDensity": 0.61,
+   "coinDensity": 0.58,
+   "movingChance": 0.31,
+   "starScores": [
+    2000,
+    2800,
+    3800
+   ]
+  },
+  {
+   "id": 49,
+   "world": 2,
+   "name": "Snow Mountains 9",
+   "objective": "Coins",
+   "target": 89,
+   "baseSpeed": 15.6,
+   "maxSpeed": 26.6,
+   "acceleration": 0.158,
+   "obstacleDensity": 0.62,
+   "coinDensity": 0.58,
+   "movingChance": 0.32,
+   "starScores": [
+    712,
+    1068,
+    1602
+   ]
+  },
+  {
+   "id": 50,
+   "world": 2,
+   "name": "Snow Mountains 10",
+   "objective": "Time",
+   "target": 81,
+   "baseSpeed": 15.8,
+   "maxSpeed": 26.8,
+   "acceleration": 0.159,
+   "obstacleDensity": 0.62,
+   "coinDensity": 0.58,
+   "movingChance": 0.33,
+   "starScores": [
+    1134,
+    1620,
+    2268
+   ]
+  },
+  {
+   "id": 51,
+   "world": 2,
+   "name": "Snow Mountains 11",
+   "objective": "Distance",
+   "target": 2075,
+   "baseSpeed": 15.9,
+   "maxSpeed": 26.9,
+   "acceleration": 0.161,
+   "obstacleDensity": 0.63,
+   "coinDensity": 0.57,
+   "movingChance": 0.34,
+   "starScores": [
+    2075,
+    2905,
+    3943
+   ]
+  },
+  {
+   "id": 52,
+   "world": 2,
+   "name": "Snow Mountains 12",
+   "objective": "Coins",
+   "target": 92,
+   "baseSpeed": 16.1,
+   "maxSpeed": 27.1,
+   "acceleration": 0.162,
+   "obstacleDensity": 0.63,
+   "coinDensity": 0.57,
+   "movingChance": 0.35,
+   "starScores": [
+    736,
+    1104,
+    1656
+   ]
+  },
+  {
+   "id": 53,
+   "world": 2,
+   "name": "Snow Mountains 13",
+   "objective": "Distance",
+   "target": 2125,
+   "baseSpeed": 16.2,
+   "maxSpeed": 27.2,
+   "acceleration": 0.163,
+   "obstacleDensity": 0.64,
+   "coinDensity": 0.57,
+   "movingChance": 0.36,
+   "starScores": [
+    2125,
+    2975,
+    4038
+   ]
+  },
+  {
+   "id": 54,
+   "world": 2,
+   "name": "Snow Mountains 14",
+   "objective": "Distance",
+   "target": 2150,
+   "baseSpeed": 16.4,
+   "maxSpeed": 27.4,
+   "acceleration": 0.164,
+   "obstacleDensity": 0.64,
+   "coinDensity": 0.57,
+   "movingChance": 0.37,
+   "starScores": [
+    2150,
+    3010,
+    4085
+   ]
+  },
+  {
+   "id": 55,
+   "world": 2,
+   "name": "Snow Mountains 15",
+   "objective": "Time",
+   "target": 84,
+   "baseSpeed": 16.5,
+   "maxSpeed": 27.5,
+   "acceleration": 0.165,
+   "obstacleDensity": 0.65,
+   "coinDensity": 0.56,
+   "movingChance": 0.38,
+   "starScores": [
+    1176,
+    1680,
+    2352
+   ]
+  },
+  {
+   "id": 56,
+   "world": 2,
+   "name": "Snow Mountains 16",
+   "objective": "Distance",
+   "target": 2200,
+   "baseSpeed": 16.6,
+   "maxSpeed": 27.6,
+   "acceleration": 0.167,
+   "obstacleDensity": 0.66,
+   "coinDensity": 0.56,
+   "movingChance": 0.39,
+   "starScores": [
+    2200,
+    3080,
+    4180
+   ]
+  },
+  {
+   "id": 57,
+   "world": 2,
+   "name": "Snow Mountains 17",
+   "objective": "Distance",
+   "target": 2225,
+   "baseSpeed": 16.8,
+   "maxSpeed": 27.8,
+   "acceleration": 0.168,
+   "obstacleDensity": 0.66,
+   "coinDensity": 0.56,
+   "movingChance": 0.4,
+   "starScores": [
+    2225,
+    3115,
+    4228
+   ]
+  },
+  {
+   "id": 58,
+   "world": 2,
+   "name": "Snow Mountains 18",
+   "objective": "Coins",
+   "target": 98,
+   "baseSpeed": 16.9,
+   "maxSpeed": 27.9,
+   "acceleration": 0.169,
+   "obstacleDensity": 0.67,
+   "coinDensity": 0.56,
+   "movingChance": 0.41,
+   "starScores": [
+    784,
+    1176,
+    1764
+   ]
+  },
+  {
+   "id": 59,
+   "world": 2,
+   "name": "Snow Mountains 19",
+   "objective": "Distance",
+   "target": 2275,
+   "baseSpeed": 17.1,
+   "maxSpeed": 28.1,
+   "acceleration": 0.17,
+   "obstacleDensity": 0.67,
+   "coinDensity": 0.55,
+   "movingChance": 0.42,
+   "starScores": [
+    2275,
+    3185,
+    4323
+   ]
+  },
+  {
+   "id": 60,
+   "world": 2,
+   "name": "Snow Mountains 20",
+   "objective": "Time",
+   "target": 90,
+   "baseSpeed": 17.3,
+   "maxSpeed": 28.3,
+   "acceleration": 0.172,
+   "obstacleDensity": 0.68,
+   "coinDensity": 0.55,
+   "movingChance": 0.43,
+   "starScores": [
+    1260,
+    1800,
+    2520
+   ]
+  },
+  {
+   "id": 61,
+   "world": 3,
+   "name": "Neon City 1",
+   "objective": "Distance",
+   "target": 2325,
+   "baseSpeed": 15.6,
+   "maxSpeed": 28.1,
+   "acceleration": 0.173,
+   "obstacleDensity": 0.68,
+   "coinDensity": 0.55,
+   "movingChance": 0.36,
+   "starScores": [
+    2325,
+    3255,
+    4418
+   ]
+  },
+  {
+   "id": 62,
+   "world": 3,
+   "name": "Neon City 2",
+   "objective": "Distance",
+   "target": 2350,
+   "baseSpeed": 15.8,
+   "maxSpeed": 28.3,
+   "acceleration": 0.174,
+   "obstacleDensity": 0.69,
+   "coinDensity": 0.55,
+   "movingChance": 0.37,
+   "starScores": [
+    2350,
+    3290,
+    4465
+   ]
+  },
+  {
+   "id": 63,
+   "world": 3,
+   "name": "Neon City 3",
+   "objective": "Coins",
+   "target": 103,
+   "baseSpeed": 15.9,
+   "maxSpeed": 28.4,
+   "acceleration": 0.175,
+   "obstacleDensity": 0.69,
+   "coinDensity": 0.54,
+   "movingChance": 0.38,
+   "starScores": [
+    824,
+    1236,
+    1854
+   ]
+  },
+  {
+   "id": 64,
+   "world": 3,
+   "name": "Neon City 4",
+   "objective": "Distance",
+   "target": 2400,
+   "baseSpeed": 16.1,
+   "maxSpeed": 28.6,
+   "acceleration": 0.176,
+   "obstacleDensity": 0.7,
+   "coinDensity": 0.54,
+   "movingChance": 0.39,
+   "starScores": [
+    2400,
+    3360,
+    4560
+   ]
+  },
+  {
+   "id": 65,
+   "world": 3,
+   "name": "Neon City 5",
+   "objective": "Time",
+   "target": 93,
+   "baseSpeed": 16.2,
+   "maxSpeed": 28.7,
+   "acceleration": 0.178,
+   "obstacleDensity": 0.71,
+   "coinDensity": 0.54,
+   "movingChance": 0.4,
+   "starScores": [
+    1302,
+    1860,
+    2604
+   ]
+  },
+  {
+   "id": 66,
+   "world": 3,
+   "name": "Neon City 6",
+   "objective": "Coins",
+   "target": 106,
+   "baseSpeed": 16.4,
+   "maxSpeed": 28.9,
+   "acceleration": 0.179,
+   "obstacleDensity": 0.71,
+   "coinDensity": 0.54,
+   "movingChance": 0.41,
+   "starScores": [
+    848,
+    1272,
+    1908
+   ]
+  },
+  {
+   "id": 67,
+   "world": 3,
+   "name": "Neon City 7",
+   "objective": "Distance",
+   "target": 2475,
+   "baseSpeed": 16.5,
+   "maxSpeed": 29,
+   "acceleration": 0.18,
+   "obstacleDensity": 0.72,
+   "coinDensity": 0.53,
+   "movingChance": 0.42,
+   "starScores": [
+    2475,
+    3465,
+    4703
+   ]
+  },
+  {
+   "id": 68,
+   "world": 3,
+   "name": "Neon City 8",
+   "objective": "Distance",
+   "target": 2500,
+   "baseSpeed": 16.6,
+   "maxSpeed": 29.1,
+   "acceleration": 0.181,
+   "obstacleDensity": 0.72,
+   "coinDensity": 0.53,
+   "movingChance": 0.43,
+   "starScores": [
+    2500,
+    3500,
+    4750
+   ]
+  },
+  {
+   "id": 69,
+   "world": 3,
+   "name": "Neon City 9",
+   "objective": "Coins",
+   "target": 109,
+   "baseSpeed": 16.8,
+   "maxSpeed": 29.3,
+   "acceleration": 0.182,
+   "obstacleDensity": 0.73,
+   "coinDensity": 0.53,
+   "movingChance": 0.44,
+   "starScores": [
+    872,
+    1308,
+    1962
+   ]
+  },
+  {
+   "id": 70,
+   "world": 3,
+   "name": "Neon City 10",
+   "objective": "Time",
+   "target": 96,
+   "baseSpeed": 16.9,
+   "maxSpeed": 29.4,
+   "acceleration": 0.184,
+   "obstacleDensity": 0.73,
+   "coinDensity": 0.53,
+   "movingChance": 0.45,
+   "starScores": [
+    1344,
+    1920,
+    2688
+   ]
+  },
+  {
+   "id": 71,
+   "world": 3,
+   "name": "Neon City 11",
+   "objective": "Distance",
+   "target": 2575,
+   "baseSpeed": 17.1,
+   "maxSpeed": 29.6,
+   "acceleration": 0.185,
+   "obstacleDensity": 0.74,
+   "coinDensity": 0.52,
+   "movingChance": 0.46,
+   "starScores": [
+    2575,
+    3605,
+    4893
+   ]
+  },
+  {
+   "id": 72,
+   "world": 3,
+   "name": "Neon City 12",
+   "objective": "Coins",
+   "target": 112,
+   "baseSpeed": 17.3,
+   "maxSpeed": 29.8,
+   "acceleration": 0.186,
+   "obstacleDensity": 0.74,
+   "coinDensity": 0.52,
+   "movingChance": 0.47,
+   "starScores": [
+    896,
+    1344,
+    2016
+   ]
+  },
+  {
+   "id": 73,
+   "world": 3,
+   "name": "Neon City 13",
+   "objective": "Distance",
+   "target": 2625,
+   "baseSpeed": 17.4,
+   "maxSpeed": 29.9,
+   "acceleration": 0.187,
+   "obstacleDensity": 0.75,
+   "coinDensity": 0.52,
+   "movingChance": 0.48,
+   "starScores": [
+    2625,
+    3675,
+    4988
+   ]
+  },
+  {
+   "id": 74,
+   "world": 3,
+   "name": "Neon City 14",
+   "objective": "Distance",
+   "target": 2650,
+   "baseSpeed": 17.6,
+   "maxSpeed": 30.1,
+   "acceleration": 0.188,
+   "obstacleDensity": 0.76,
+   "coinDensity": 0.52,
+   "movingChance": 0.49,
+   "starScores": [
+    2650,
+    3710,
+    5035
+   ]
+  },
+  {
+   "id": 75,
+   "world": 3,
+   "name": "Neon City 15",
+   "objective": "Time",
+   "target": 99,
+   "baseSpeed": 17.7,
+   "maxSpeed": 30.2,
+   "acceleration": 0.19,
+   "obstacleDensity": 0.76,
+   "coinDensity": 0.51,
+   "movingChance": 0.5,
+   "starScores": [
+    1386,
+    1980,
+    2772
+   ]
+  },
+  {
+   "id": 76,
+   "world": 3,
+   "name": "Neon City 16",
+   "objective": "Distance",
+   "target": 2700,
+   "baseSpeed": 17.9,
+   "maxSpeed": 30.4,
+   "acceleration": 0.191,
+   "obstacleDensity": 0.77,
+   "coinDensity": 0.51,
+   "movingChance": 0.51,
+   "starScores": [
+    2700,
+    3780,
+    5130
+   ]
+  },
+  {
+   "id": 77,
+   "world": 3,
+   "name": "Neon City 17",
+   "objective": "Distance",
+   "target": 2725,
+   "baseSpeed": 18,
+   "maxSpeed": 30.5,
+   "acceleration": 0.192,
+   "obstacleDensity": 0.77,
+   "coinDensity": 0.51,
+   "movingChance": 0.52,
+   "starScores": [
+    2725,
+    3815,
+    5178
+   ]
+  },
+  {
+   "id": 78,
+   "world": 3,
+   "name": "Neon City 18",
+   "objective": "Coins",
+   "target": 118,
+   "baseSpeed": 18.1,
+   "maxSpeed": 30.6,
+   "acceleration": 0.193,
+   "obstacleDensity": 0.78,
+   "coinDensity": 0.51,
+   "movingChance": 0.53,
+   "starScores": [
+    944,
+    1416,
+    2124
+   ]
+  },
+  {
+   "id": 79,
+   "world": 3,
+   "name": "Neon City 19",
+   "objective": "Distance",
+   "target": 2775,
+   "baseSpeed": 18.3,
+   "maxSpeed": 30.8,
+   "acceleration": 0.195,
+   "obstacleDensity": 0.78,
+   "coinDensity": 0.5,
+   "movingChance": 0.54,
+   "starScores": [
+    2775,
+    3885,
+    5273
+   ]
+  },
+  {
+   "id": 80,
+   "world": 3,
+   "name": "Neon City 20",
+   "objective": "Time",
+   "target": 105,
+   "baseSpeed": 18.4,
+   "maxSpeed": 30.9,
+   "acceleration": 0.196,
+   "obstacleDensity": 0.79,
+   "coinDensity": 0.5,
+   "movingChance": 0.55,
+   "starScores": [
+    1470,
+    2100,
+    2940
+   ]
+  },
+  {
+   "id": 81,
+   "world": 4,
+   "name": "Lost Kingdom 1",
+   "objective": "Distance",
+   "target": 2825,
+   "baseSpeed": 16.8,
+   "maxSpeed": 30.8,
+   "acceleration": 0.197,
+   "obstacleDensity": 0.79,
+   "coinDensity": 0.5,
+   "movingChance": 0.48,
+   "starScores": [
+    2825,
+    3955,
+    5368
+   ]
+  },
+  {
+   "id": 82,
+   "world": 4,
+   "name": "Lost Kingdom 2",
+   "objective": "Distance",
+   "target": 2850,
+   "baseSpeed": 16.9,
+   "maxSpeed": 30.9,
+   "acceleration": 0.198,
+   "obstacleDensity": 0.8,
+   "coinDensity": 0.5,
+   "movingChance": 0.49,
+   "starScores": [
+    2850,
+    3990,
+    5415
+   ]
+  },
+  {
+   "id": 83,
+   "world": 4,
+   "name": "Lost Kingdom 3",
+   "objective": "Coins",
+   "target": 123,
+   "baseSpeed": 17.1,
+   "maxSpeed": 31.1,
+   "acceleration": 0.199,
+   "obstacleDensity": 0.81,
+   "coinDensity": 0.49,
+   "movingChance": 0.5,
+   "starScores": [
+    984,
+    1476,
+    2214
+   ]
+  },
+  {
+   "id": 84,
+   "world": 4,
+   "name": "Lost Kingdom 4",
+   "objective": "Distance",
+   "target": 2900,
+   "baseSpeed": 17.3,
+   "maxSpeed": 31.3,
+   "acceleration": 0.201,
+   "obstacleDensity": 0.81,
+   "coinDensity": 0.49,
+   "movingChance": 0.51,
+   "starScores": [
+    2900,
+    4060,
+    5510
+   ]
+  },
+  {
+   "id": 85,
+   "world": 4,
+   "name": "Lost Kingdom 5",
+   "objective": "Time",
+   "target": 108,
+   "baseSpeed": 17.4,
+   "maxSpeed": 31.4,
+   "acceleration": 0.202,
+   "obstacleDensity": 0.82,
+   "coinDensity": 0.49,
+   "movingChance": 0.52,
+   "starScores": [
+    1512,
+    2160,
+    3024
+   ]
+  },
+  {
+   "id": 86,
+   "world": 4,
+   "name": "Lost Kingdom 6",
+   "objective": "Coins",
+   "target": 126,
+   "baseSpeed": 17.6,
+   "maxSpeed": 31.6,
+   "acceleration": 0.203,
+   "obstacleDensity": 0.82,
+   "coinDensity": 0.49,
+   "movingChance": 0.53,
+   "starScores": [
+    1008,
+    1512,
+    2268
+   ]
+  },
+  {
+   "id": 87,
+   "world": 4,
+   "name": "Lost Kingdom 7",
+   "objective": "Distance",
+   "target": 2975,
+   "baseSpeed": 17.7,
+   "maxSpeed": 31.7,
+   "acceleration": 0.204,
+   "obstacleDensity": 0.83,
+   "coinDensity": 0.48,
+   "movingChance": 0.54,
+   "starScores": [
+    2975,
+    4165,
+    5653
+   ]
+  },
+  {
+   "id": 88,
+   "world": 4,
+   "name": "Lost Kingdom 8",
+   "objective": "Distance",
+   "target": 3000,
+   "baseSpeed": 17.9,
+   "maxSpeed": 31.9,
+   "acceleration": 0.205,
+   "obstacleDensity": 0.83,
+   "coinDensity": 0.48,
+   "movingChance": 0.55,
+   "starScores": [
+    3000,
+    4200,
+    5700
+   ]
+  },
+  {
+   "id": 89,
+   "world": 4,
+   "name": "Lost Kingdom 9",
+   "objective": "Coins",
+   "target": 129,
+   "baseSpeed": 18,
+   "maxSpeed": 32,
+   "acceleration": 0.207,
+   "obstacleDensity": 0.84,
+   "coinDensity": 0.48,
+   "movingChance": 0.56,
+   "starScores": [
+    1032,
+    1548,
+    2322
+   ]
+  },
+  {
+   "id": 90,
+   "world": 4,
+   "name": "Lost Kingdom 10",
+   "objective": "Time",
+   "target": 111,
+   "baseSpeed": 18.2,
+   "maxSpeed": 32.2,
+   "acceleration": 0.208,
+   "obstacleDensity": 0.84,
+   "coinDensity": 0.48,
+   "movingChance": 0.57,
+   "starScores": [
+    1554,
+    2220,
+    3108
+   ]
+  },
+  {
+   "id": 91,
+   "world": 4,
+   "name": "Lost Kingdom 11",
+   "objective": "Distance",
+   "target": 3075,
+   "baseSpeed": 18.3,
+   "maxSpeed": 32.3,
+   "acceleration": 0.209,
+   "obstacleDensity": 0.85,
+   "coinDensity": 0.47,
+   "movingChance": 0.58,
+   "starScores": [
+    3075,
+    4305,
+    5843
+   ]
+  },
+  {
+   "id": 92,
+   "world": 4,
+   "name": "Lost Kingdom 12",
+   "objective": "Coins",
+   "target": 132,
+   "baseSpeed": 18.4,
+   "maxSpeed": 32.4,
+   "acceleration": 0.21,
+   "obstacleDensity": 0.86,
+   "coinDensity": 0.47,
+   "movingChance": 0.59,
+   "starScores": [
+    1056,
+    1584,
+    2376
+   ]
+  },
+  {
+   "id": 93,
+   "world": 4,
+   "name": "Lost Kingdom 13",
+   "objective": "Distance",
+   "target": 3125,
+   "baseSpeed": 18.6,
+   "maxSpeed": 32.6,
+   "acceleration": 0.212,
+   "obstacleDensity": 0.86,
+   "coinDensity": 0.47,
+   "movingChance": 0.6,
+   "starScores": [
+    3125,
+    4375,
+    5938
+   ]
+  },
+  {
+   "id": 94,
+   "world": 4,
+   "name": "Lost Kingdom 14",
+   "objective": "Distance",
+   "target": 3150,
+   "baseSpeed": 18.8,
+   "maxSpeed": 32.8,
+   "acceleration": 0.213,
+   "obstacleDensity": 0.87,
+   "coinDensity": 0.47,
+   "movingChance": 0.61,
+   "starScores": [
+    3150,
+    4410,
+    5985
+   ]
+  },
+  {
+   "id": 95,
+   "world": 4,
+   "name": "Lost Kingdom 15",
+   "objective": "Time",
+   "target": 114,
+   "baseSpeed": 18.9,
+   "maxSpeed": 32.9,
+   "acceleration": 0.214,
+   "obstacleDensity": 0.87,
+   "coinDensity": 0.46,
+   "movingChance": 0.62,
+   "starScores": [
+    1596,
+    2280,
+    3192
+   ]
+  },
+  {
+   "id": 96,
+   "world": 4,
+   "name": "Lost Kingdom 16",
+   "objective": "Distance",
+   "target": 3200,
+   "baseSpeed": 19.1,
+   "maxSpeed": 33.1,
+   "acceleration": 0.215,
+   "obstacleDensity": 0.88,
+   "coinDensity": 0.46,
+   "movingChance": 0.63,
+   "starScores": [
+    3200,
+    4480,
+    6080
+   ]
+  },
+  {
+   "id": 97,
+   "world": 4,
+   "name": "Lost Kingdom 17",
+   "objective": "Distance",
+   "target": 3225,
+   "baseSpeed": 19.2,
+   "maxSpeed": 33.2,
+   "acceleration": 0.216,
+   "obstacleDensity": 0.88,
+   "coinDensity": 0.46,
+   "movingChance": 0.64,
+   "starScores": [
+    3225,
+    4515,
+    6128
+   ]
+  },
+  {
+   "id": 98,
+   "world": 4,
+   "name": "Lost Kingdom 18",
+   "objective": "Coins",
+   "target": 138,
+   "baseSpeed": 19.4,
+   "maxSpeed": 33.4,
+   "acceleration": 0.218,
+   "obstacleDensity": 0.89,
+   "coinDensity": 0.46,
+   "movingChance": 0.65,
+   "starScores": [
+    1104,
+    1656,
+    2484
+   ]
+  },
+  {
+   "id": 99,
+   "world": 4,
+   "name": "Lost Kingdom 19",
+   "objective": "Distance",
+   "target": 3275,
+   "baseSpeed": 19.5,
+   "maxSpeed": 33.5,
+   "acceleration": 0.219,
+   "obstacleDensity": 0.89,
+   "coinDensity": 0.45,
+   "movingChance": 0.66,
+   "starScores": [
+    3275,
+    4585,
+    6223
+   ]
+  },
+  {
+   "id": 100,
+   "world": 4,
+   "name": "Lost Kingdom 20",
+   "objective": "Time",
+   "target": 120,
+   "baseSpeed": 19.7,
+   "maxSpeed": 33.7,
+   "acceleration": 0.22,
+   "obstacleDensity": 0.9,
+   "coinDensity": 0.45,
+   "movingChance": 0.67,
+   "starScores": [
+    1680,
+    2400,
+    3360
+   ]
+  }
+ ]
+}
